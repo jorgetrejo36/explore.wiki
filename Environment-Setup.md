@@ -14,3 +14,12 @@ _MacOS_
 Make sure to install the following VS Code extensions:
 * [Flutter](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter)
 * [Dart](https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code)
+
+# Flutter DevTools
+To use the DevTools Flutter offers in VSCode do the following:
+1. Open the command pallete.
+    * Mac: Cmd + Shift + P
+    * Windows: Ctrl + Shift + P
+2. Type "Flutter: Open DevTools"
+
+From there you should be able to open windows for whichever DevTools you would like to use.

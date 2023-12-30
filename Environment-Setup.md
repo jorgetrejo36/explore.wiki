@@ -14,6 +14,7 @@ _MacOS_
 Make sure to install the following VS Code extensions:
 * [Flutter](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter)
 * [Dart](https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code)
+* Gradle for Java
 
 # Flutter DevTools
 To use the DevTools Flutter offers in VSCode do the following:

@@ -3,7 +3,7 @@ Before any of the following ensure that Flutter is installed on your computer wi
 
 [Install Flutter](https://docs.flutter.dev/get-started/install)
 
-Project created with version: 3.13.8-stable
+Project created with version: 3.16.7-stable
 
 **Notes:**
 

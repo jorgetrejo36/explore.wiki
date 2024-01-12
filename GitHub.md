@@ -1,0 +1,2 @@
+# Merging
+Before any merges happen run the following command: `dart fix --apply`. This will ensure that all the warnings that come from the linter are fixed. This will help avoid unnecessary merge conflicts that are only in conflict due to code formatting.

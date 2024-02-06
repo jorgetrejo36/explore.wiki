@@ -14,3 +14,6 @@ class _Car {
   late int? miles;
 }
 ```
+# After Schema Changes
+
+After any changes to the schema the following command should be run: `dart run realm generate`

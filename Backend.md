@@ -21,3 +21,10 @@ class _Car {
 # After Schema Changes
 
 After any changes to the schema the following command should be run: `dart run realm generate`
+
+# Accessing Realm File with Android Emulator
+This assumes that you have not changed the path the realm file should be loaded on
+
+1. Open Android Studio
+2. Once the emulator is up and running click "Device Explorer" which should be on the side panel that's on the right side of the screen.
+3. The path should be: `/data/data/<your-app-package-name>/files/default.realm`
